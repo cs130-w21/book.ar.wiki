@@ -18,6 +18,10 @@ $ yarn start
 3. On the Select screen, you can choose to take a picture or submit an image from your gallery. Be sure the image clearly displays the book title(s). 
 <img src="https://user-images.githubusercontent.com/43871876/110188991-91f09780-7dd2-11eb-94f1-2ee1138aab89.png" width="256">
 
+4. The application will return recommendations from the titles based on user preferences. 
+
+5. User preferences can be updated on the Profile page. 
+
 
 
 
