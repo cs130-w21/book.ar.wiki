@@ -13,10 +13,12 @@ $ yarn start
 <img src="https://user-images.githubusercontent.com/43871876/110182851-78475400-7dc2-11eb-8e5d-7bfd8d14385d.png" width="256">
 
 2. Use the navigation bar to view the Home, Select, or Profile screen
-<img src="https://user-images.githubusercontent.com/43871876/110188991-91f09780-7dd2-11eb-94f1-2ee1138aab89.png" width="256">
+<img src="https://user-images.githubusercontent.com/43871876/110189079-c82e1700-7dd2-11eb-8161-d2c9ed092285.jpg" width="512">
 
 3. On the Select screen, you can choose to take a picture or submit an image from your gallery. Be sure the image clearly displays the book title(s). 
-<img src="https://user-images.githubusercontent.com/43871876/110189079-c82e1700-7dd2-11eb-8161-d2c9ed092285.jpg" width="256">
+<img src="https://user-images.githubusercontent.com/43871876/110188991-91f09780-7dd2-11eb-94f1-2ee1138aab89.png" width="256">
+
+
 
 
 
