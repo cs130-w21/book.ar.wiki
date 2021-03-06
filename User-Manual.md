@@ -1,11 +1,17 @@
 ## How to Install
 ### On Android
+Connect an Android phone to the computer and follow the instructions to enable USB debugging: https://reactnative.dev/docs/running-on-device
+
 $ git clone https://github.com/cs130-w21/book.ar.git
+
 $ cd book.ar
+
 $ yarn install
 
 In two separate tabs
+
 $ npx react-native run-android --verbose
+
 $ yarn start
 
 ## How to Use
