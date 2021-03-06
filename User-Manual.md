@@ -15,8 +15,8 @@ $ npx react-native run-android --verbose
 $ yarn start
 
 ## How to Use
-1. Register through Firebase authentication with your email address
-<img src="https://user-images.githubusercontent.com/43871876/110182851-78475400-7dc2-11eb-8e5d-7bfd8d14385d.png" width="256">
+1. Register through Firebase authentication with your email address. You can also input your preferences to personalize what recommendations you receive. 
+<img src="https://user-images.githubusercontent.com/43871876/110190031-30cac300-7dd6-11eb-8ce4-2bd4f6788f12.png" width="256">
 
 
 2. Use the navigation bar to view the Home, Select, or Profile screen
@@ -30,7 +30,6 @@ $ yarn start
 4. The application will return recommendations from the titles based on user preferences. 
 
 
-5. User preferences can be updated on the Profile page. 
 
 
 
