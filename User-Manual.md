@@ -14,6 +14,10 @@ $ npx react-native run-android --verbose
 
 $ yarn start
 
+### On iOS
+
+Please follow the following guide on launching React Native apps in iOS: https://reactnative.dev/docs/running-on-device
+
 ## How to Use
 1. Register through Firebase authentication with your email address. You can also input your preferences to personalize what recommendations you receive. 
 
