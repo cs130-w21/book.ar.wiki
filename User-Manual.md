@@ -10,7 +10,7 @@ $ yarn install
 
 In two separate tabs
 
-$ npx react-native run-android --verbose
+$ yarn android
 
 $ yarn start
 
