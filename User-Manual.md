@@ -2,18 +2,19 @@
 ### On Android
 Connect an Android phone to the computer and follow the instructions to enable USB debugging: https://reactnative.dev/docs/running-on-device
 
+```bash
 $ git clone https://github.com/cs130-w21/book.ar.git
-
 $ cd book.ar/BookAr
-
 $ yarn install
+```
 
-In two separate tabs
-
+In two separate terminals, run the following commands:
+```bash
 $ yarn android
-
+```
+```bash
 $ yarn start
-
+```
 ### On iOS
 
 Please follow the following guide on launching React Native apps in iOS: https://reactnative.dev/docs/running-on-device
